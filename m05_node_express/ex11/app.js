@@ -1,0 +1,5 @@
+const express=require('express'); const bcrypt=require('bcryptjs'); const app=express(); app.use(express.json());
+const users=[];
+app.post('/api/users',(req,res)=>{const {username,email,password}=req.body||{}; if(!username||!email||!password)return res.status(400).json({erro:'username, email e password são obrigatórios'}); if(!/^\S+@\S+\.\S+$/.test(email))return res.status(400).json({erro:'Email inválido'}); if(password.length<8)return res.status(400).json({erro:'Password deve ter pelo menos 8 caracteres'}); if(users.some(u=>u.email===email||u.username===username))return res.status(409).json({erro:'Utilizador já existe'}); const passwordHash=bcrypt.hashSync(password,10); const user={id:users.length+1,username,email,passwordHash}; users.push(user); res.status(201).json({id:user.id,username:user.username,email:user.email});});
+app.get('/api/users',(req,res)=>res.status(200).json(users.map(({id,username,email})=>({id,username,email}))));
+app.listen(3000,()=>console.log('Registo de utilizadores em http://localhost:3000'));

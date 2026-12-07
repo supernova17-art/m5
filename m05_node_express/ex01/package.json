@@ -1,0 +1,11 @@
+{
+  "name": "ex01-first-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex01-first-node",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}

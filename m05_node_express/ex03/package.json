@@ -1,0 +1,11 @@
+{
+  "name": "ex03-json-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex03-json-manager",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}

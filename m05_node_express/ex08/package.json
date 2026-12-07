@@ -1,0 +1,13 @@
+{
+  "name": "ex08-middleware",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex08-middleware",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

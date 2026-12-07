@@ -1,0 +1,11 @@
+{
+  "name": "ex04-http-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex04-http-server",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}

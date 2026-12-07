@@ -1,0 +1,11 @@
+{
+  "name": "ex09-database",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex09-database",
+  "main": "app.js",
+  "scripts": {
+    "start": "echo \"Este exercício é o script SQL biblioteca.sql\""
+  },
+  "dependencies": {}
+}

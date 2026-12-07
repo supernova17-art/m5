@@ -1,0 +1,14 @@
+{
+  "name": "ex10-node-sql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex10-node-sql",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}

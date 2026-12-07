@@ -1,0 +1,11 @@
+{
+  "name": "ex02-file-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Módulo 05 - ex02-file-system",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {}
+}
